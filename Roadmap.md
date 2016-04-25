@@ -6,8 +6,9 @@
 -- Verison 0.3:
 - [ ] More story
 - [ ] More locations
-- [ ] Sidequest Generator
+- [ ] Side quest Generator
 - [ ] Updated combat
+- [ ] Factions
 
 -- Version 0.4:
 - [ ] ???
