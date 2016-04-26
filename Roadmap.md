@@ -2,13 +2,12 @@
 - [ ] More encounters
 - [ ] More stuff to do
 - [ ] More silliness
-
--- Verison 0.3:
+Version 0.21:
 - [ ] More story
 - [ ] More locations
 - [ ] Side quest Generator
 - [ ] Updated combat
 - [ ] Factions
 
--- Version 0.4:
+-- Version 0.22:
 - [ ] ???
