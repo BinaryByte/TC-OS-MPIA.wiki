@@ -2,6 +2,7 @@
 - [ ] More encounters
 - [ ] More stuff to do
 - [ ] More silliness
+
 Version 0.21:
 - [ ] More story
 - [ ] More locations
