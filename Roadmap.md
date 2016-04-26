@@ -1,7 +1,7 @@
 -- Version 0.2:
-- [ ] More encounters
-- [ ] More stuff to do
-- [ ] More silliness
+- [x] More encounters
+- [x] More stuff to do
+- [x] More silliness
 
 Version 0.21:
 - [ ] More story
