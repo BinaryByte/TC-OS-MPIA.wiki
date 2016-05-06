@@ -3,7 +3,7 @@ edit(text);
 clear();
 systems.combat(enemyName, enemyHealth, enemyAttack, enemyDefense, combatEnd);
 systems.travel(place, placeName, distance);
-page.buttonCreate(value, onClick);
+pages.buttonCreate(value, onClick);
 ```
 
 edit(text); creates a string of text that the player can see.
@@ -14,4 +14,4 @@ systems.combat(enemyName, enemyHealth, enemyAttack, enemyDefense, combatEnd); st
 
 systems.travel(place, placeName, distance); has the player travel between places, be sure to have place and placeName as strings. place is called in a switch statement in Travel.js, which executes the function. Add your own case depending on place, but if you are confused, contact tyly04 for help.
 
-page.buttonCreate(value, onClick); Creates a button and puts it into the body tag, right after your code.
+pages.buttonCreate(value, onClick); Creates a button and puts it into the body tag, right after your code.
