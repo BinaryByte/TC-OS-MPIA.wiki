@@ -1,6 +1,5 @@
 ```javascript 
 edit(text);
-clear();
 systems.combat(enemyName, enemyHealth, enemyAttack, enemyDefense, combatEnd);
 systems.travel(place, placeName, distance);
 pages.buttonCreate(value, onClick);
@@ -8,7 +7,11 @@ pages.buttonCreate(value, onClick);
 
 edit(text); creates a string of text that the player can see.
 
-clear(); clears the page of all text.
+~~clear(); clears the page of all text.~~
+**As of now, clear has exceeded the maximum call stack size. Use instead:**
+```javascript
+document.body.innerHTML = "";
+```
 
 systems.combat(enemyName, enemyHealth, enemyAttack, enemyDefense, combatEnd); starts a combat encounter with the assigned variables. Remember to put enemyName and combatEnd into a string. enemyName is the name players see when they are attacked, and combatEnd is part of the switch statement in CombatSystem.js. Add your own case depending on combatEnd, but if you are confused, contact tyly04 for help.
 
@@ -27,11 +30,13 @@ spiderAttack();
 }
 ```
 
-###Clear:
+~~###Clear~~:
+
+###Document.body.innerHTML:
 
 ```javascript
 function spiderQueen(){
-clear();
+document.body.innerHTML = "";
 edit("The giant spider queen comes out and screeches at you!");
 }
 ```
