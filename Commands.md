@@ -15,3 +15,50 @@ systems.combat(enemyName, enemyHealth, enemyAttack, enemyDefense, combatEnd); st
 systems.travel(place, placeName, distance); has the player travel between places, be sure to have place and placeName as strings. place is called in a switch statement in Travel.js, which executes the function. Add your own case depending on place, but if you are confused, contact tyly04 for help.
 
 pages.buttonCreate(value, onClick); Creates a button and puts it into the body tag, right after your code.
+
+##Command Examples:
+###Edit:
+
+```javascript
+function caveSpiders(){
+edit("You come upon a spider cave.");
+edit("Suddenly, spiders attack!");
+spiderAttack();
+}
+```
+
+###Clear:
+
+```javascript
+function spiderQueen(){
+clear();
+edit("The giant spider queen comes out and screeches at you!");
+}
+```
+
+###Systems.combat
+
+```javascript
+function spiderAttack(){
+systems.combat(15,20,20,5,"spiderQueen");
+}
+```
+
+###Systems.travel
+
+```javascript
+function goToSpiderCave(){
+systems.travel("spiderCave","Spider Cave", 20);
+}
+```
+
+###Pages.buttonCreate
+
+```javascript
+clear();
+edit("You discover a chest in the spider cave! <p>");
+pages.buttonCreate("Open", "caveSpiders()");
+edit("</p><p>");
+pages.buttonCreate("Leave", "leaveSpiderCave()");
+edit("</p>");
+```
